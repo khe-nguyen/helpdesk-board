@@ -117,3 +117,7 @@ export const tickets = [
       updatedAt: '2025-11-07T09:15:00Z'
     }
 ];
+
+export async function GET() {
+  return Response.json(tickets);
+}
