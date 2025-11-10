@@ -16,3 +16,8 @@
 - [x] **State + Controlled Inputs** — Status, priority, and search inputs are fully controlled through React state.
 - [x] **Effects + Cleanup** — Initial fetch plus live update interval with cleanup on unmount.
 - [x] **UX + Conditional Rendering** — Loading, error, and empty messaging plus disabled queue buttons.
+
+## Feature Highlights
+- Tickets are fetched from `/api/tickets`, which returns 13 seed records with varied status/priority.
+- Users can filter by status/priority, search by keyword, and queue tickets with quick remove/clear actions.
+- Ticket cards show live status/priority updates every 6–10 seconds, updating `updatedAt` to keep the list fresh.
