@@ -6,6 +6,7 @@ import PriorityFilter from './PriorityFilter';
 import SearchBox from './SearchBox';
 import TicketList from './TicketList';
 import MyQueueSummary from './MyQueueSummary';
+import StatusMessage from './StatusMessage';
 
 export default function Board() {
   const [tickets, setTickets] = useState([]);
@@ -127,7 +128,7 @@ export default function Board() {
         </div>
         <SearchBox value={search} onChange={(val) => setSearch(val)} />
       </div>
-
+      <StatusMessage loading={loading} error={error} isEmpty={!loading && visibleTickets.length === 0} />
       <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
         <div className="md:col-span-2">
           <TicketList tickets={visibleTickets} onAddToQueue={handleAddToQueue} queueMap={queue} />
